@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+
+# Runtime booth leaderboard (local only)
+data/runtime/
+
+# Sky's The Limit 2026 hackathon data: licensed, must NOT be committed or published
+data/generated/
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb

@@ -1,0 +1,285 @@
+{
+  "dataset": {
+    "mode": "placeholder",
+    "label": "PLACEHOLDER DATA",
+    "note": "Fictional clutch scenarios for development and demo. Not real match data. Replace with scenarios generated from official GRID VALORANT feeds via npm run import:grid."
+  },
+  "scenarios": [
+    {
+      "id": "placeholder-01",
+      "arena": "Aurora Yard",
+      "side": "defense",
+      "clutcher": "Kestrel",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 41,
+      "spikePlanted": true,
+      "weapon": "Marksman rifle",
+      "health": 100,
+      "answer": "win",
+      "reveal": "Kestrel wins the 1v3 and defuses with 4 seconds to spare.",
+      "timeline": [
+        {
+          "t": 41,
+          "text": "Kestrel holds the long angle and drops the first attacker"
+        },
+        {
+          "t": 47,
+          "text": "Second attacker trades off a flank, Kestrel survives on 12 HP"
+        },
+        {
+          "t": 55,
+          "text": "Last attacker whiffs the swing"
+        },
+        {
+          "t": 58,
+          "text": "Defuse completes"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-02",
+      "arena": "Copperline",
+      "side": "attack",
+      "clutcher": "Marlow",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 63,
+      "spikePlanted": false,
+      "weapon": "SMG",
+      "health": 74,
+      "answer": "kills",
+      "reveal": "Marlow takes one down, then falls to the last defender.",
+      "timeline": [
+        {
+          "t": 63,
+          "text": "Marlow swings wide and wins the first duel"
+        },
+        {
+          "t": 69,
+          "text": "Last defender holds a tight angle"
+        },
+        {
+          "t": 71,
+          "text": "Marlow is eliminated, round lost"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-03",
+      "arena": "Harbor Nine",
+      "side": "defense",
+      "clutcher": "Ibex",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 4,
+      "secondsIntoRound": 18,
+      "spikePlanted": false,
+      "weapon": "Heavy rifle",
+      "health": 100,
+      "answer": "none",
+      "reveal": "A 1v4 early in the round: Ibex is cleaned up without a pick.",
+      "timeline": [
+        {
+          "t": 18,
+          "text": "Four attackers stack the site together"
+        },
+        {
+          "t": 22,
+          "text": "Ibex is eliminated before he can trade"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-04",
+      "arena": "Skyvault",
+      "side": "attack",
+      "clutcher": "Sable",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 52,
+      "spikePlanted": true,
+      "weapon": "Marksman rifle",
+      "health": 88,
+      "answer": "win",
+      "reveal": "Sable plants, plays time, and takes both duels from a safe angle.",
+      "timeline": [
+        {
+          "t": 52,
+          "text": "Spike is down and Sable repositions behind cover"
+        },
+        {
+          "t": 61,
+          "text": "First defender peeks and loses the duel"
+        },
+        {
+          "t": 66,
+          "text": "Second defender rotates late and is caught"
+        },
+        {
+          "t": 67,
+          "text": "Round won"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-05",
+      "arena": "Marble Gate",
+      "side": "defense",
+      "clutcher": "Quill",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 27,
+      "spikePlanted": false,
+      "weapon": "Pistol",
+      "health": 45,
+      "answer": "none",
+      "reveal": "On low health with a pistol, Quill never gets a shot off.",
+      "timeline": [
+        {
+          "t": 27,
+          "text": "Quill rotates alone through a dark corridor"
+        },
+        {
+          "t": 30,
+          "text": "Attackers swing together, Quill is eliminated"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-06",
+      "arena": "Aurora Yard",
+      "side": "attack",
+      "clutcher": "Tamsin",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 70,
+      "spikePlanted": true,
+      "weapon": "Heavy rifle",
+      "health": 100,
+      "answer": "kills",
+      "reveal": "Tamsin clears two, but the last defender defuses first.",
+      "timeline": [
+        {
+          "t": 70,
+          "text": "Tamsin clears the first corner"
+        },
+        {
+          "t": 74,
+          "text": "Second defender dies to a clean spray"
+        },
+        {
+          "t": 80,
+          "text": "Last defender slips a defuse in under cover"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-07",
+      "arena": "Copperline",
+      "side": "defense",
+      "clutcher": "Orion",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 35,
+      "spikePlanted": false,
+      "weapon": "Shotgun",
+      "health": 100,
+      "answer": "win",
+      "reveal": "Orion ambushes both attackers at the choke.",
+      "timeline": [
+        {
+          "t": 35,
+          "text": "Orion waits behind the door"
+        },
+        {
+          "t": 38,
+          "text": "Ambush on the first attacker"
+        },
+        {
+          "t": 41,
+          "text": "Second attacker panics and runs into the shot"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-08",
+      "arena": "Harbor Nine",
+      "side": "attack",
+      "clutcher": "Juno",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 5,
+      "secondsIntoRound": 12,
+      "spikePlanted": false,
+      "weapon": "Sidearm only",
+      "health": 100,
+      "answer": "none",
+      "reveal": "A 1v5 right out of the gate is a lost cause.",
+      "timeline": [
+        {
+          "t": 12,
+          "text": "Juno is isolated after a failed entry"
+        },
+        {
+          "t": 15,
+          "text": "Five defenders collapse, Juno is eliminated"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-09",
+      "arena": "Skyvault",
+      "side": "defense",
+      "clutcher": "Brix",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 48,
+      "spikePlanted": true,
+      "weapon": "Marksman rifle",
+      "health": 62,
+      "answer": "kills",
+      "reveal": "Brix lands two shots, but runs out of time to defuse.",
+      "timeline": [
+        {
+          "t": 48,
+          "text": "Brix opens with a long-range pick"
+        },
+        {
+          "t": 54,
+          "text": "Brix takes a second kill from the corner"
+        },
+        {
+          "t": 61,
+          "text": "Spike detonates before the defuse completes"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-10",
+      "arena": "Marble Gate",
+      "side": "attack",
+      "clutcher": "Lumen",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 58,
+      "spikePlanted": true,
+      "weapon": "SMG",
+      "health": 100,
+      "answer": "win",
+      "reveal": "Lumen plays the post-plant perfectly and wins a clean 1v2.",
+      "timeline": [
+        {
+          "t": 58,
+          "text": "Lumen holds a crossfire with the planted spike"
+        },
+        {
+          "t": 62,
+          "text": "First defender is eliminated on the peek"
+        },
+        {
+          "t": 67,
+          "text": "Second defender tries to defuse and is caught"
+        }
+      ]
+    }
+  ]
+}
