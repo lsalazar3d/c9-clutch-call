@@ -28,15 +28,7 @@ This is an unofficial fan project. It is not affiliated with Cloud9, JetBrains, 
 
 ### JetBrains tools used
 
-**[PLACEHOLDER — fill after real JetBrains use. Do not invent this section.]**
-
-Hackathon rules require at least one JetBrains tool (a JetBrains IDE such as WebStorm, IntelliJ IDEA, PyCharm, Rider, or DataGrip; JetBrains Air; or Junie). Record only tools that were actually used, and what each one did. Example shape after the work is real:
-
-- **WebStorm:** [what you used it for]
-- **Junie:** [what you asked it to change, and what landed]
-- **JetBrains Air:** [if used]
-
-Until that work is done, this entry is not ready to submit.
+- **IntelliJ IDEA 2025.3:** used to fix the English/Spanish toggle. Switching languages while the answer feedback is showing now re-renders the explanation, card tags, and call buttons in the chosen language.
 
 ## Methodology
 
@@ -54,11 +46,10 @@ The live second screen polls the leaderboard so a crowd can watch ranks change w
 
 - Repo: https://github.com/lsalazar3d/c9-clutch-call
 - Demo: https://c9-clutch-call.lsalazar3d.workers.dev
-- Video: **[YouTube URL — record after JetBrains use, under 3 minutes, public]**
+- Video: **[YouTube URL — placeholder. A local demo video exists (92.7 seconds) but has not been uploaded.]**
 
 ## Still needed before submit
 
-- Real JetBrains tool use, then complete the section above
-- Public YouTube demo in your own voice
+- Public YouTube demo in your own voice (local 92.7-second video exists; not uploaded yet)
 - Devpost registration and the submission form
 - Keep the repo and demo public through judging

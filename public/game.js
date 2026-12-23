@@ -284,21 +284,42 @@ function setLang(lang) {
   saveLang(state.lang);
   applyChrome();
   if (state.screen === 'attract') drawMini();
-  if (state.screen === 'play' && state.run && !state.run.locked && state.run.current) {
-    const raw = state.run.current.raw;
+  if (state.screen === 'play' && state.run && state.run.current) {
+    const run = state.run;
+    const raw = run.current.raw;
     const view = localizeScenario(raw, state.lang);
-    state.run.current.view = view;
+    run.current.view = view;
     $('c-arena').textContent = view.arena;
     $('c-brief').textContent = view.brief || '';
     $('c-side').textContent = raw.side === 'attack' ? t(state.lang, 'attacking') : t(state.lang, 'defending');
     $('ask').textContent = t(state.lang, 'ask');
+    const tags = [t(state.lang, 'intoRound', { t: mmss(raw.secondsIntoRound) })];
+    tags.push(raw.spikePlanted ? t(state.lang, 'spikePlanted') : t(state.lang, 'noPlant'));
+    if (view.weapon) tags.push(view.weapon);
+    if (raw.health) tags.push(t(state.lang, 'hp', { n: raw.health }));
+    $('c-tags').replaceChildren(...tags.map((tag) => el('li', tag === t(state.lang, 'spikePlanted') ? 'hot' : '', tag)));
     const calls = callsFor(state.lang);
+    // While the answer feedback is showing the round is locked; keep the buttons disabled and their right/wrong marks.
+    const answered = run.locked ? run.rounds[run.rounds.length - 1] : null;
     $('buttons').replaceChildren(...calls.map((c) => {
       const b = el('button', 'call'); b.dataset.id = c.id;
       b.append(el('span', 'k', c.key), el('span', 'lbl', c.label), el('span', 'sub', c.sub));
+      if (answered) {
+        b.disabled = true;
+        if (c.id === raw.answer) b.classList.add('right');
+        else if (c.id === answered.choice) b.classList.add('wrong');
+      }
       b.addEventListener('click', () => answer(c.id));
       return b;
     }));
+    const reveal = $('reveal');
+    if (answered && !reveal.hidden) {
+      const pts = answered.correct
+          ? t(state.lang, 'plusPoints', { n: answered.points }) + (answered.multiplier > 1 ? t(state.lang, 'timesMult', { n: answered.multiplier }) : '')
+          : t(state.lang, 'missed');
+      reveal.replaceChildren(el('b', '', pts), el('span', '', view.reveal));
+      answered.view = view;
+    }
     hud();
   }
 }

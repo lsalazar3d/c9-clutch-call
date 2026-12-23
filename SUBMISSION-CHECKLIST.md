@@ -8,9 +8,8 @@
 - [ ] Join the Cloud9 Discord (Resources tab) for office hours.
 
 ## 2. Build with a JetBrains tool (required: at least one of WebStorm/IntelliJ/Rider/etc., JetBrains Air, or Junie)
-- [ ] Activate WebStorm with the emailed code; copy `/workspace/funding/cloud9-clutch-call/` to your laptop and open it as a project.
-- [ ] Use **Junie** (or Air) for real changes (sound, polish, scenario art, Spanish toggle, tests...). Judges score genuine JetBrains use.
-- [ ] Commit the `.idea/`, `.junie/` or `.air/` folder as proof (no secrets inside).
+- [x] IntelliJ IDEA 2025.3 was used to fix the English/Spanish toggle. Switching languages while the answer feedback is showing now re-renders the explanation, card tags, and call buttons in the chosen language.
+- [x] Commit the `.idea/` folder as proof (no secrets inside). `workspace.xml` is not committed.
 - [ ] Rules require a new or **significantly updated** project after Nov 17, 2026: make at least one visible upgrade of your own.
 
 ## 3. Swap in official GRID data (optional; public on GitHub, no Devpost registration needed)
@@ -25,7 +24,7 @@
 - [ ] Deploy the `public/` folder as a free static site (Vercel/Netlify/GitHub Pages). Must stay free and open, no login, through Feb 3, 2027. (It runs on placeholder data by design.)
 
 ## 5. Demo video, in your own voice
-- [ ] **Under 3 minutes**, **public on YouTube**. Show: start screen, a 60 s run with streak multiplier, the instant-replay card, saving initials, the live `/board.html` on a second screen, and WebStorm + Junie on screen briefly. Mention GRID data if used.
+- [ ] **Under 3 minutes**, **public on YouTube**. Show: start screen, a 60 s run with streak multiplier, the instant-replay card, saving initials, the live `/board.html` on a second screen, and IntelliJ IDEA on screen briefly. Mention GRID data if used. A local demo video exists (92.7 seconds) but has not been uploaded.
 - [ ] No copyrighted music, no third-party logos/trademarks (no Cloud9 or Riot logos).
 
 ## 6. Submit on Devpost (aim for Jan 8; hard stop Jan 12, 2:00 PM ET)

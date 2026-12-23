@@ -60,8 +60,8 @@ https://c9-clutch-call.lsalazar3d.workers.dev (static build of `public/`: bundle
 
 ## JetBrains tools
 
-Hackathon rules require at least one JetBrains tool (WebStorm, IntelliJ, Rider, JetBrains Air, or Junie). That work still has to be done for real on a licensed JetBrains install. This repository does not include fabricated `.idea`, `.junie`, or `.air` proof.
+IntelliJ IDEA 2025.3 was used to fix the English/Spanish toggle. Switching languages while the answer feedback is showing now re-renders the explanation, card tags, and call buttons in the chosen language. The `.idea/` project files from that IntelliJ session are committed; `workspace.xml` is not.
 
 ## Devpost draft
 
-See `DEVPOST.md` for name, tagline, description, and methodology. Fill the JetBrains-tools section after real JetBrains use.
+See `DEVPOST.md` for name, tagline, description, and methodology.
