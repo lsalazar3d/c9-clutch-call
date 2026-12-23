@@ -41,6 +41,7 @@ test('extracts clutches with correct outcomes (Cloud9 filter)', async () => {
   assert.equal(got[0].enemiesAlive, 5); assert.equal(got[1].enemiesAlive, 4);
   assert.equal(got[0].side, 'attack'); assert.equal(got[0].arena, 'Lotus'); assert.equal(got[0].clutcher, 'P-a5');
   assert.ok(got[0].timeline.length >= 2);
+  assert.ok(got[0].es && got[0].es.reveal && got[0].es.timeline.length === got[0].timeline.length);
   assert.deepEqual(validateDoc({ dataset: { mode: 'grid', label: 'x' }, scenarios: got }), []);
 });
 

@@ -11,8 +11,9 @@ const ok = (m) => console.log('ok   ' + m);
 // Keep the static-hosting copy of the placeholder data in sync with the canonical file.
 fs.copyFileSync(path.join(ROOT, 'data/scenarios.sample.json'), path.join(ROOT, 'public/scenarios.sample.json'));
 
-const need = ['public/index.html', 'public/board.html', 'public/style.css', 'public/game.js', 'public/board.js', 'public/logic.js', 'public/store.js', 'public/scenarios.sample.json',
-  'data/scenarios.sample.json', 'server.js', 'LICENSE', 'README.md'];
+const need = ['public/index.html', 'public/board.html', 'public/style.css', 'public/game.js', 'public/board.js', 'public/logic.js', 'public/store.js',
+  'public/i18n.js', 'public/audio.js', 'public/art.js', 'public/scenarios.sample.json',
+  'data/scenarios.sample.json', 'server.js', 'LICENSE', 'README.md', 'DEVPOST.md'];
 for (const f of need) (fs.existsSync(path.join(ROOT, f)) ? ok(f) : fail('missing ' + f));
 
 const sample = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/scenarios.sample.json'), 'utf8'));
@@ -20,7 +21,7 @@ const errs = validateDoc(sample);
 errs.length ? fail('sample data: ' + errs.join('; ')) : ok('sample data valid (' + sample.scenarios.length + ' scenarios, mode=' + sample.dataset.mode + ')');
 if (sample.dataset.mode !== 'placeholder') fail('sample dataset must stay labelled placeholder');
 
-for (const f of ['server.js', 'lib/scenarios.js', 'lib/leaderboard.js', 'tools/grid-import.mjs', 'public/game.js', 'public/board.js', 'public/logic.js', 'public/store.js']) {
+for (const f of ['server.js', 'lib/scenarios.js', 'lib/leaderboard.js', 'tools/grid-import.mjs', 'public/game.js', 'public/board.js', 'public/logic.js', 'public/store.js', 'public/i18n.js', 'public/audio.js', 'public/art.js']) {
   const r = spawnSync(process.execPath, ['--check', path.join(ROOT, f)], { encoding: 'utf8' });
   r.status === 0 ? ok('syntax ' + f) : fail('syntax ' + f + '\n' + r.stderr);
 }

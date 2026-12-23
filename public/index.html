@@ -3,41 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#071018">
   <title>C9 Clutch Call</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2300aeef%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27white%27%3EC9%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='2' y='2' width='44' height='44' rx='12' fill='%23082033' stroke='%233ec6ff' stroke-width='2'/%3E%3Ccircle cx='24' cy='24' r='11' fill='none' stroke='%237ee0d6' stroke-width='2'/%3E%3Ccircle cx='24' cy='24' r='3.5' fill='%23f4c56d'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="fx" class="fx" hidden></div>
   <div id="app">
     <header class="top">
-      <div class="brand">C9 <b>CLUTCH CALL</b></div>
-      <div id="badge" class="badge" title="Where the scenarios come from">LOADING...</div>
+      <div class="brand" id="brand">
+        <span class="mark-slot" id="mark"></span>
+        <span>C9 <b>CLUTCH CALL</b></span>
+      </div>
+      <div class="top-actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" id="lang-en" class="chip" data-lang="en">EN</button>
+          <button type="button" id="lang-es" class="chip" data-lang="es">ES</button>
+        </div>
+        <button type="button" id="btn-mute" class="chip" aria-pressed="false">Sound</button>
+        <div id="badge" class="badge" title="Where the scenarios come from">LOADING...</div>
+      </div>
     </header>
 
     <section id="screen-attract" class="screen active" aria-live="polite">
-      <h1>Can you read a clutch?</h1>
-      <p class="lead">You get <b>60 seconds</b>. A teammate is alone against a squad. Call how the round ends.<br>Right calls build a streak and a bigger multiplier.</p>
-      <ul class="calls">
-        <li><span class="k">1</span> <b>CLUTCH IT</b> wins the round</li>
-        <li><span class="k">2</span> <b>TRADE &amp; FALL</b> gets a kill, still loses</li>
-        <li><span class="k">3</span> <b>NO LUCK</b> loses with no kill</li>
+      <p class="kicker" id="attract-kicker">60-second booth challenge</p>
+      <h1 id="attract-title">Can you read a clutch?</h1>
+      <p class="lead" id="attract-lead">A teammate is alone against a squad. Call how the round ends before the clock hits zero. Right calls build a streak and a bigger multiplier.</p>
+      <ul class="calls" id="attract-calls">
+        <li><span class="k">1</span> <b>CLUTCH IT</b> <span class="call-sub">wins the round</span></li>
+        <li><span class="k">2</span> <b>TRADE &amp; FALL</b> <span class="call-sub">gets a kill, still loses</span></li>
+        <li><span class="k">3</span> <b>NO LUCK</b> <span class="call-sub">loses with no kill</span></li>
       </ul>
       <button id="btn-start" class="big" autofocus>TAP TO START <small>or press Space</small></button>
-      <div class="mini"><h2>Today's top 5</h2><ol id="mini-board"></ol></div>
+      <p class="hint" id="keys-hint">Keys 1 · 2 · 3</p>
+      <div class="mini"><h2 id="mini-title">Today's top 5</h2><ol id="mini-board"></ol></div>
+      <p class="disclaimer" id="disclaimer">Unofficial fan project. Original names, arenas, and art.</p>
     </section>
 
     <section id="screen-play" class="screen" aria-live="off">
       <div class="hud">
-        <div class="stat"><span class="lbl">SCORE</span><span id="hud-score">0</span></div>
+        <div class="stat"><span class="lbl" id="lbl-score">SCORE</span><span id="hud-score">0</span></div>
         <div class="timer"><div id="timer-bar"></div><span id="timer-text">1:00</span></div>
-        <div class="stat right"><span class="lbl">STREAK</span><span id="hud-streak">0</span><span id="hud-mult" class="mult">x1</span></div>
+        <div class="stat right">
+          <span class="lbl" id="lbl-streak">STREAK</span>
+          <span id="hud-streak">0</span>
+          <span id="hud-mult" class="mult">x1</span>
+          <div class="pips-mult" id="mult-pips" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="next-mult" id="next-mult"></span>
+        </div>
       </div>
       <article id="card" class="card">
+        <div class="arena-frame" id="c-art"></div>
         <div class="card-top"><span id="c-arena"></span><span id="c-side"></span></div>
         <div class="versus"><div class="pips ally" id="c-ally"></div><div class="vs" id="c-vs">1v3</div><div class="pips foe" id="c-foe"></div></div>
         <p id="c-name" class="who"></p>
+        <p id="c-brief" class="brief"></p>
         <ul id="c-tags" class="tags"></ul>
-        <p class="ask">How does this round end?</p>
+        <div class="hpbar" id="c-hpwrap" hidden><i id="c-hp"></i></div>
+        <p class="ask" id="ask">How does this round end?</p>
       </article>
       <div id="buttons" class="buttons"></div>
       <div id="reveal" class="reveal" hidden></div>
