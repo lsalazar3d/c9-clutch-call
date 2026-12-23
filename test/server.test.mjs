@@ -16,7 +16,7 @@ async function withServer(fn) {
 
 test('serves the game page, scripts and styles', async () => {
   await withServer(async (base) => {
-    for (const p of ['/', '/board.html', '/game.js', '/logic.js', '/style.css']) {
+    for (const p of ['/', '/board.html', '/game.js', '/logic.js', '/style.css', '/i18n.js']) {
       const res = await fetch(base + p);
       assert.equal(res.status, 200, p);
     }
@@ -24,10 +24,25 @@ test('serves the game page, scripts and styles', async () => {
   });
 });
 
-test('scenarios API returns the 10 placeholder scenarios', async () => {
+test('scenarios API returns placeholder data, or a local GRID import when present', async () => {
   await withServer(async (base) => {
     const data = await (await fetch(base + '/api/scenarios')).json();
-    assert.equal(data.scenarios.length, 10); assert.equal(data.dataset.mode, 'placeholder');
+    if (data.dataset.mode === 'placeholder') {
+      assert.equal(data.scenarios.length, 24);
+      assert.match(data.dataset.label, /PLACEHOLDER/);
+    } else {
+      assert.equal(data.dataset.mode, 'grid');
+      assert.ok(data.scenarios.length >= 5);
+    }
+  });
+});
+
+test('serves i18n, audio, art and the leaderboard page', async () => {
+  await withServer(async (base) => {
+    for (const p of ['/i18n.js', '/audio.js', '/art.js', '/board.html']) {
+      const res = await fetch(base + p);
+      assert.equal(res.status, 200, p);
+    }
   });
 });
 

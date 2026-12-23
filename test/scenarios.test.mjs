@@ -6,12 +6,14 @@ import { ROOT, validateDoc, validateScenario, loadScenarios } from '../lib/scena
 
 const sample = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/scenarios.sample.json'), 'utf8'));
 
-test('sample data: 10 valid scenarios, clearly labelled placeholder', () => {
-  assert.equal(sample.scenarios.length, 10);
+test('sample data: 24 valid scenarios, clearly labelled placeholder', () => {
+  assert.equal(sample.scenarios.length, 24);
   assert.deepEqual(validateDoc(sample), []);
   assert.equal(sample.dataset.mode, 'placeholder');
   assert.match(sample.dataset.label, /PLACEHOLDER/);
   assert.ok(sample.scenarios.every((s) => s.id.startsWith('placeholder-')));
+  assert.ok(sample.scenarios.every((s) => s.es && s.es.reveal && Array.isArray(s.es.timeline)));
+  assert.ok(sample.scenarios.every((s) => /Placeholder Team/.test(s.team)));
 });
 
 test('sample data covers all three outcomes', () => {

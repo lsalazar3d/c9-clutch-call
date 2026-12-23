@@ -17,6 +17,7 @@
       "weapon": "Marksman rifle",
       "health": 100,
       "answer": "win",
+      "brief": "Spike is down. Kestrel is the last defender, full health, holding the long angle.",
       "reveal": "Kestrel wins the 1v3 and defuses with 4 seconds to spare.",
       "timeline": [
         {
@@ -35,7 +36,31 @@
           "t": 58,
           "text": "Defuse completes"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Patio Aurora",
+        "weapon": "Rifle de precisión",
+        "brief": "El spike está plantado. Kestrel es el último defensor, a vida completa, cubriendo el ángulo largo.",
+        "reveal": "Kestrel gana el 1v3 y desactiva con 4 segundos de margen.",
+        "timeline": [
+          {
+            "t": 41,
+            "text": "Kestrel cubre el ángulo largo y elimina al primer atacante"
+          },
+          {
+            "t": 47,
+            "text": "El segundo atacante entra por el flanco; Kestrel sobrevive con 12 PV"
+          },
+          {
+            "t": 55,
+            "text": "El último atacante falla el peek"
+          },
+          {
+            "t": 58,
+            "text": "La desactivación se completa"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-02",
@@ -49,6 +74,7 @@
       "weapon": "SMG",
       "health": 74,
       "answer": "kills",
+      "brief": "Late round, no plant. Marlow is hurt and facing two defenders on site.",
       "reveal": "Marlow takes one down, then falls to the last defender.",
       "timeline": [
         {
@@ -63,7 +89,27 @@
           "t": 71,
           "text": "Marlow is eliminated, round lost"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Línea Cobre",
+        "weapon": "Subfusil",
+        "brief": "Ronda tardía, sin plantar. Marlow está herido y enfrenta a dos defensores en el site.",
+        "reveal": "Marlow elimina a uno y luego cae ante el último defensor.",
+        "timeline": [
+          {
+            "t": 63,
+            "text": "Marlow abre amplio y gana el primer duelo"
+          },
+          {
+            "t": 69,
+            "text": "El último defensor cubre un ángulo cerrado"
+          },
+          {
+            "t": 71,
+            "text": "Marlow es eliminado; ronda perdida"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-03",
@@ -77,6 +123,7 @@
       "weapon": "Heavy rifle",
       "health": 100,
       "answer": "none",
+      "brief": "Early collapse. Four attackers stack the site while Ibex is isolated.",
       "reveal": "A 1v4 early in the round: Ibex is cleaned up without a pick.",
       "timeline": [
         {
@@ -87,7 +134,23 @@
           "t": 22,
           "text": "Ibex is eliminated before he can trade"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Puerto Nueve",
+        "weapon": "Rifle pesado",
+        "brief": "Colapso temprano. Cuatro atacantes se apilan en el site mientras Ibex queda aislado.",
+        "reveal": "Un 1v4 al inicio: Ibex cae sin conseguir una baja.",
+        "timeline": [
+          {
+            "t": 18,
+            "text": "Cuatro atacantes entran juntos al site"
+          },
+          {
+            "t": 22,
+            "text": "Ibex es eliminado antes de poder tradear"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-04",
@@ -101,6 +164,7 @@
       "weapon": "Marksman rifle",
       "health": 88,
       "answer": "win",
+      "brief": "Post-plant. Sable has the spike down and a long rifle against two retakers.",
       "reveal": "Sable plants, plays time, and takes both duels from a safe angle.",
       "timeline": [
         {
@@ -119,7 +183,31 @@
           "t": 67,
           "text": "Round won"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Bóveda Cielo",
+        "weapon": "Rifle de precisión",
+        "brief": "Post-plant. Sable tiene el spike abajo y un rifle largo contra dos que retoman.",
+        "reveal": "Sable planta, juega el tiempo y gana ambos duelos desde un ángulo seguro.",
+        "timeline": [
+          {
+            "t": 52,
+            "text": "El spike está abajo y Sable se reposiciona a cubierto"
+          },
+          {
+            "t": 61,
+            "text": "El primer defensor asoma y pierde el duelo"
+          },
+          {
+            "t": 66,
+            "text": "El segundo defensor rota tarde y es cazado"
+          },
+          {
+            "t": 67,
+            "text": "Ronda ganada"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-05",
@@ -133,6 +221,7 @@
       "weapon": "Pistol",
       "health": 45,
       "answer": "none",
+      "brief": "Eco round. Quill is low, pistol only, rotating alone through a dark hall.",
       "reveal": "On low health with a pistol, Quill never gets a shot off.",
       "timeline": [
         {
@@ -143,7 +232,23 @@
           "t": 30,
           "text": "Attackers swing together, Quill is eliminated"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Puerta Mármol",
+        "weapon": "Pistola",
+        "brief": "Ronda eco. Quill está bajo, solo con pistola, rotando solo por un pasillo oscuro.",
+        "reveal": "Con poca vida y una pistola, Quill no llega a disparar.",
+        "timeline": [
+          {
+            "t": 27,
+            "text": "Quill rota solo por un corredor oscuro"
+          },
+          {
+            "t": 30,
+            "text": "Los atacantes asoman juntos; Quill es eliminado"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-06",
@@ -157,6 +262,7 @@
       "weapon": "Heavy rifle",
       "health": 100,
       "answer": "kills",
+      "brief": "Spike ticking. Tamsin has a heavy rifle and three defenders left to clear.",
       "reveal": "Tamsin clears two, but the last defender defuses first.",
       "timeline": [
         {
@@ -171,7 +277,27 @@
           "t": 80,
           "text": "Last defender slips a defuse in under cover"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Patio Aurora",
+        "weapon": "Rifle pesado",
+        "brief": "El spike corre. Tamsin tiene rifle pesado y tres defensores por limpiar.",
+        "reveal": "Tamsin limpia a dos, pero el último defensor desactiva primero.",
+        "timeline": [
+          {
+            "t": 70,
+            "text": "Tamsin limpia la primera esquina"
+          },
+          {
+            "t": 74,
+            "text": "El segundo defensor cae ante un spray limpio"
+          },
+          {
+            "t": 80,
+            "text": "El último defensor desactiva a cubierto"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-07",
@@ -185,6 +311,7 @@
       "weapon": "Shotgun",
       "health": 100,
       "answer": "win",
+      "brief": "Close range. Orion waits behind the door with a shotgun and two attackers incoming.",
       "reveal": "Orion ambushes both attackers at the choke.",
       "timeline": [
         {
@@ -199,7 +326,27 @@
           "t": 41,
           "text": "Second attacker panics and runs into the shot"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Línea Cobre",
+        "weapon": "Escopeta",
+        "brief": "Corta distancia. Orion espera tras la puerta con escopeta y dos atacantes en camino.",
+        "reveal": "Orion embosca a ambos atacantes en el choke.",
+        "timeline": [
+          {
+            "t": 35,
+            "text": "Orion espera detrás de la puerta"
+          },
+          {
+            "t": 38,
+            "text": "Emboscada al primer atacante"
+          },
+          {
+            "t": 41,
+            "text": "El segundo atacante entra en pánico y come el disparo"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-08",
@@ -213,6 +360,7 @@
       "weapon": "Sidearm only",
       "health": 100,
       "answer": "none",
+      "brief": "Failed entry. Juno is alone at 1v5 with a sidearm and the whole site intact.",
       "reveal": "A 1v5 right out of the gate is a lost cause.",
       "timeline": [
         {
@@ -223,7 +371,23 @@
           "t": 15,
           "text": "Five defenders collapse, Juno is eliminated"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Puerto Nueve",
+        "weapon": "Solo pistola",
+        "brief": "Entrada fallida. Juno está solo en un 1v5 con pistola y el site intacto.",
+        "reveal": "Un 1v5 nada más empezar es una causa perdida.",
+        "timeline": [
+          {
+            "t": 12,
+            "text": "Juno queda aislado tras una entrada fallida"
+          },
+          {
+            "t": 15,
+            "text": "Cinco defensores cierran; Juno es eliminado"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-09",
@@ -237,6 +401,7 @@
       "weapon": "Marksman rifle",
       "health": 62,
       "answer": "kills",
+      "brief": "Retake window. Brix is hurt, holding a long rifle, spike already planted.",
       "reveal": "Brix lands two shots, but runs out of time to defuse.",
       "timeline": [
         {
@@ -251,7 +416,27 @@
           "t": 61,
           "text": "Spike detonates before the defuse completes"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Bóveda Cielo",
+        "weapon": "Rifle de precisión",
+        "brief": "Ventana de retake. Brix está herido, con rifle largo y el spike ya plantado.",
+        "reveal": "Brix acierta dos disparos, pero se queda sin tiempo para desactivar.",
+        "timeline": [
+          {
+            "t": 48,
+            "text": "Brix abre con una baja a larga distancia"
+          },
+          {
+            "t": 54,
+            "text": "Brix saca una segunda baja desde la esquina"
+          },
+          {
+            "t": 61,
+            "text": "El spike detona antes de completar la desactivación"
+          }
+        ]
+      }
     },
     {
       "id": "placeholder-10",
@@ -265,6 +450,7 @@
       "weapon": "SMG",
       "health": 100,
       "answer": "win",
+      "brief": "Clean post-plant. Lumen holds a crossfire with full health and an SMG.",
       "reveal": "Lumen plays the post-plant perfectly and wins a clean 1v2.",
       "timeline": [
         {
@@ -279,7 +465,713 @@
           "t": 67,
           "text": "Second defender tries to defuse and is caught"
         }
-      ]
+      ],
+      "es": {
+        "arena": "Puerta Mármol",
+        "weapon": "Subfusil",
+        "brief": "Post-plant limpio. Lumen cubre un fuego cruzado a vida completa con subfusil.",
+        "reveal": "Lumen juega el post-plant a la perfección y gana un 1v2 limpio.",
+        "timeline": [
+          {
+            "t": 58,
+            "text": "Lumen cubre un fuego cruzado con el spike plantado"
+          },
+          {
+            "t": 62,
+            "text": "El primer defensor cae al asomar"
+          },
+          {
+            "t": 67,
+            "text": "El segundo defensor intenta desactivar y es cazado"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-11",
+      "arena": "Neon Docks",
+      "side": "defense",
+      "clutcher": "Vesper",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 44,
+      "spikePlanted": true,
+      "weapon": "Burst rifle",
+      "health": 81,
+      "answer": "win",
+      "brief": "Retake on the docks. Vesper has a burst rifle and two attackers playing time.",
+      "reveal": "Vesper wins both retake duels and taps the spike with time to spare.",
+      "timeline": [
+        {
+          "t": 44,
+          "text": "Vesper swings the first attacker off the crate"
+        },
+        {
+          "t": 51,
+          "text": "Second attacker is caught mid-reposition"
+        },
+        {
+          "t": 56,
+          "text": "Defuse completes"
+        }
+      ],
+      "es": {
+        "arena": "Muelles Neón",
+        "weapon": "Rifle de ráfaga",
+        "brief": "Retake en los muelles. Vesper tiene rifle de ráfaga y dos atacantes jugando el tiempo.",
+        "reveal": "Vesper gana ambos duelos del retake y toca el spike con tiempo de sobra.",
+        "timeline": [
+          {
+            "t": 44,
+            "text": "Vesper saca al primer atacante de la caja"
+          },
+          {
+            "t": 51,
+            "text": "El segundo atacante es cazado a mitad de reposicion"
+          },
+          {
+            "t": 56,
+            "text": "La desactivación se completa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-12",
+      "arena": "Glass Ridge",
+      "side": "attack",
+      "clutcher": "Rook",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 33,
+      "spikePlanted": false,
+      "weapon": "Light rifle",
+      "health": 100,
+      "answer": "none",
+      "brief": "Mid-round execute stalls. Rook is last alive, three defenders still set on site.",
+      "reveal": "Rook never finds a duel and is cleaned up on the ridge.",
+      "timeline": [
+        {
+          "t": 33,
+          "text": "Rook tries to lurk the flank"
+        },
+        {
+          "t": 37,
+          "text": "Three defenders collapse together"
+        },
+        {
+          "t": 39,
+          "text": "Rook is eliminated with no kill"
+        }
+      ],
+      "es": {
+        "arena": "Cresta de Vidrio",
+        "weapon": "Rifle ligero",
+        "brief": "El execute se atasca a mitad de ronda. Rook es el último vivo y hay tres defensores en el site.",
+        "reveal": "Rook no encuentra un duelo y cae en la cresta.",
+        "timeline": [
+          {
+            "t": 33,
+            "text": "Rook intenta lurkear el flanco"
+          },
+          {
+            "t": 37,
+            "text": "Tres defensores cierran juntos"
+          },
+          {
+            "t": 39,
+            "text": "Rook es eliminado sin baja"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-13",
+      "arena": "Iron Hollow",
+      "side": "defense",
+      "clutcher": "Nia",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 4,
+      "secondsIntoRound": 22,
+      "spikePlanted": false,
+      "weapon": "Heavy rifle",
+      "health": 100,
+      "answer": "kills",
+      "brief": "Site hit. Nia is last defender with a heavy rifle against a four-stack.",
+      "reveal": "Nia drops one attacker, then the rest of the stack trades her out.",
+      "timeline": [
+        {
+          "t": 22,
+          "text": "Nia holds the choke and wins the first duel"
+        },
+        {
+          "t": 26,
+          "text": "The remaining attackers swing together"
+        },
+        {
+          "t": 28,
+          "text": "Nia is eliminated, site taken"
+        }
+      ],
+      "es": {
+        "arena": "Hondonada de Hierro",
+        "weapon": "Rifle pesado",
+        "brief": "Hit al site. Nia es la última defensora con rifle pesado contra un stack de cuatro.",
+        "reveal": "Nia baja a un atacante y el resto del stack la tradea.",
+        "timeline": [
+          {
+            "t": 22,
+            "text": "Nia cubre el choke y gana el primer duelo"
+          },
+          {
+            "t": 26,
+            "text": "Los atacantes restantes asoman juntos"
+          },
+          {
+            "t": 28,
+            "text": "Nia es eliminada; el site cae"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-14",
+      "arena": "Neon Docks",
+      "side": "attack",
+      "clutcher": "Calder",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 61,
+      "spikePlanted": true,
+      "weapon": "Pistol",
+      "health": 54,
+      "answer": "kills",
+      "brief": "Hero pistol. Calder is hurt after the plant, two defenders coming to retake.",
+      "reveal": "Calder wins one pistol duel, then loses the second and the round.",
+      "timeline": [
+        {
+          "t": 61,
+          "text": "Calder hits the first retaker with a pistol"
+        },
+        {
+          "t": 66,
+          "text": "Second defender swings wide"
+        },
+        {
+          "t": 68,
+          "text": "Calder is eliminated, spike still live"
+        }
+      ],
+      "es": {
+        "arena": "Muelles Neón",
+        "weapon": "Pistola",
+        "brief": "Pistola heroica. Calder está herido tras plantar; dos defensores vienen al retake.",
+        "reveal": "Calder gana un duelo de pistola, pierde el segundo y la ronda.",
+        "timeline": [
+          {
+            "t": 61,
+            "text": "Calder acierta al primer retaker con la pistola"
+          },
+          {
+            "t": 66,
+            "text": "El segundo defensor abre amplio"
+          },
+          {
+            "t": 68,
+            "text": "Calder es eliminado; el spike sigue activo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-15",
+      "arena": "Glass Ridge",
+      "side": "defense",
+      "clutcher": "Pax",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 39,
+      "spikePlanted": false,
+      "weapon": "Marksman rifle",
+      "health": 100,
+      "answer": "win",
+      "brief": "Default hold. Pax has a long rifle and two attackers walking into the ridge.",
+      "reveal": "Pax picks both attackers before they can plant.",
+      "timeline": [
+        {
+          "t": 39,
+          "text": "Pax opens with a long pick"
+        },
+        {
+          "t": 45,
+          "text": "Second attacker is caught rotating"
+        },
+        {
+          "t": 46,
+          "text": "Round won on defense"
+        }
+      ],
+      "es": {
+        "arena": "Cresta de Vidrio",
+        "weapon": "Rifle de precisión",
+        "brief": "Hold por defecto. Pax tiene rifle largo y dos atacantes entrando a la cresta.",
+        "reveal": "Pax elimina a ambos atacantes antes de que puedan plantar.",
+        "timeline": [
+          {
+            "t": 39,
+            "text": "Pax abre con una baja larga"
+          },
+          {
+            "t": 45,
+            "text": "El segundo atacante es cazado rotando"
+          },
+          {
+            "t": 46,
+            "text": "Ronda ganada en defensa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-16",
+      "arena": "Iron Hollow",
+      "side": "attack",
+      "clutcher": "Wren",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 55,
+      "spikePlanted": true,
+      "weapon": "SMG",
+      "health": 100,
+      "answer": "win",
+      "brief": "Post-plant in the hollow. Wren has an SMG and three defenders on the retake.",
+      "reveal": "Wren plays close angles and wins the 1v3 after the plant.",
+      "timeline": [
+        {
+          "t": 55,
+          "text": "Wren tucks behind the plant"
+        },
+        {
+          "t": 60,
+          "text": "First retaker falls to the SMG"
+        },
+        {
+          "t": 64,
+          "text": "Second retaker is sprayed"
+        },
+        {
+          "t": 69,
+          "text": "Last retaker is caught on the tap"
+        }
+      ],
+      "es": {
+        "arena": "Hondonada de Hierro",
+        "weapon": "Subfusil",
+        "brief": "Post-plant en la hondonada. Wren tiene subfusil y tres defensores en el retake.",
+        "reveal": "Wren juega ángulos cortos y gana el 1v3 después de plantar.",
+        "timeline": [
+          {
+            "t": 55,
+            "text": "Wren se esconde detrás del plant"
+          },
+          {
+            "t": 60,
+            "text": "El primer retaker cae ante el subfusil"
+          },
+          {
+            "t": 64,
+            "text": "El segundo retaker recibe el spray"
+          },
+          {
+            "t": 69,
+            "text": "El último retaker es cazado al tocar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-17",
+      "arena": "Harbor Nine",
+      "side": "defense",
+      "clutcher": "Sol",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 50,
+      "spikePlanted": true,
+      "weapon": "Shotgun",
+      "health": 38,
+      "answer": "none",
+      "brief": "Low HP retake. Sol has a shotgun, 38 health, and three attackers on the spike.",
+      "reveal": "Sol never reaches close range and is eliminated without a kill.",
+      "timeline": [
+        {
+          "t": 50,
+          "text": "Sol starts the retake from long"
+        },
+        {
+          "t": 53,
+          "text": "Attackers hold the close angles"
+        },
+        {
+          "t": 55,
+          "text": "Sol is eliminated"
+        }
+      ],
+      "es": {
+        "arena": "Puerto Nueve",
+        "weapon": "Escopeta",
+        "brief": "Retake con poca vida. Sol tiene escopeta, 38 PV y tres atacantes en el spike.",
+        "reveal": "Sol no llega a corta distancia y es eliminado sin baja.",
+        "timeline": [
+          {
+            "t": 50,
+            "text": "Sol empieza el retake desde lejos"
+          },
+          {
+            "t": 53,
+            "text": "Los atacantes cubren los ángulos cortos"
+          },
+          {
+            "t": 55,
+            "text": "Sol es eliminado"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-18",
+      "arena": "Copperline",
+      "side": "attack",
+      "clutcher": "Ivo",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 4,
+      "secondsIntoRound": 29,
+      "spikePlanted": false,
+      "weapon": "Heavy rifle",
+      "health": 100,
+      "answer": "kills",
+      "brief": "Split execute breaks. Ivo is last attacker, full buy, four defenders still up.",
+      "reveal": "Ivo wins two duels, then the last two defenders close the round.",
+      "timeline": [
+        {
+          "t": 29,
+          "text": "Ivo opens the site with a rifle pick"
+        },
+        {
+          "t": 34,
+          "text": "Second defender is traded"
+        },
+        {
+          "t": 40,
+          "text": "Ivo is eliminated before the plant"
+        }
+      ],
+      "es": {
+        "arena": "Línea Cobre",
+        "weapon": "Rifle pesado",
+        "brief": "El execute partido se rompe. Ivo es el último atacante, compra completa, cuatro defensores vivos.",
+        "reveal": "Ivo gana dos duelos y los dos últimos defensores cierran la ronda.",
+        "timeline": [
+          {
+            "t": 29,
+            "text": "Ivo abre el site con una baja de rifle"
+          },
+          {
+            "t": 34,
+            "text": "El segundo defensor es tradeado"
+          },
+          {
+            "t": 40,
+            "text": "Ivo es eliminado antes de plantar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-19",
+      "arena": "Skyvault",
+      "side": "defense",
+      "clutcher": "Hana",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 46,
+      "spikePlanted": true,
+      "weapon": "Light rifle",
+      "health": 100,
+      "answer": "kills",
+      "brief": "Retake clock. Hana has a light rifle and two attackers playing the planted spike.",
+      "reveal": "Hana gets one kill, then the spike detonates.",
+      "timeline": [
+        {
+          "t": 46,
+          "text": "Hana picks the first attacker"
+        },
+        {
+          "t": 53,
+          "text": "Last attacker stalls the defuse"
+        },
+        {
+          "t": 58,
+          "text": "Spike detonates"
+        }
+      ],
+      "es": {
+        "arena": "Bóveda Cielo",
+        "weapon": "Rifle ligero",
+        "brief": "Reloj de retake. Hana tiene rifle ligero y dos atacantes jugando el spike plantado.",
+        "reveal": "Hana consigue una baja y luego el spike detona.",
+        "timeline": [
+          {
+            "t": 46,
+            "text": "Hana elimina al primer atacante"
+          },
+          {
+            "t": 53,
+            "text": "El último atacante retrasa la desactivación"
+          },
+          {
+            "t": 58,
+            "text": "El spike detona"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-20",
+      "arena": "Aurora Yard",
+      "side": "attack",
+      "clutcher": "Dex",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 66,
+      "spikePlanted": false,
+      "weapon": "Burst rifle",
+      "health": 90,
+      "answer": "win",
+      "brief": "Late plant attempt. Dex still has a burst rifle and two defenders left on site.",
+      "reveal": "Dex wins both duels, plants, and holds the last seconds.",
+      "timeline": [
+        {
+          "t": 66,
+          "text": "Dex wins the first site duel"
+        },
+        {
+          "t": 70,
+          "text": "Second defender is eliminated"
+        },
+        {
+          "t": 74,
+          "text": "Plant completes and the round is won"
+        }
+      ],
+      "es": {
+        "arena": "Patio Aurora",
+        "weapon": "Rifle de ráfaga",
+        "brief": "Intento de plant tardío. Dex aún tiene rifle de ráfaga y dos defensores en el site.",
+        "reveal": "Dex gana ambos duelos, planta y aguanta los últimos segundos.",
+        "timeline": [
+          {
+            "t": 66,
+            "text": "Dex gana el primer duelo del site"
+          },
+          {
+            "t": 70,
+            "text": "El segundo defensor es eliminado"
+          },
+          {
+            "t": 74,
+            "text": "El plant se completa y la ronda se gana"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-21",
+      "arena": "Marble Gate",
+      "side": "defense",
+      "clutcher": "Ryn",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 5,
+      "secondsIntoRound": 16,
+      "spikePlanted": false,
+      "weapon": "Pistol",
+      "health": 100,
+      "answer": "none",
+      "brief": "Save round. Ryn is last defender with a pistol against a full execute.",
+      "reveal": "A 1v5 pistol hold ends with no kill.",
+      "timeline": [
+        {
+          "t": 16,
+          "text": "Five attackers hit the gate together"
+        },
+        {
+          "t": 19,
+          "text": "Ryn is eliminated"
+        }
+      ],
+      "es": {
+        "arena": "Puerta Mármol",
+        "weapon": "Pistola",
+        "brief": "Ronda de save. Ryn es el último defensor con pistola contra un execute completo.",
+        "reveal": "Un hold 1v5 con pistola termina sin baja.",
+        "timeline": [
+          {
+            "t": 16,
+            "text": "Cinco atacantes pegan juntos a la puerta"
+          },
+          {
+            "t": 19,
+            "text": "Ryn es eliminado"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-22",
+      "arena": "Neon Docks",
+      "side": "attack",
+      "clutcher": "Mira",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 48,
+      "spikePlanted": true,
+      "weapon": "Marksman rifle",
+      "health": 100,
+      "answer": "kills",
+      "brief": "Long post-plant. Mira has a marksman rifle and three retakers on the docks.",
+      "reveal": "Mira drops two retakers, then the last one defuses.",
+      "timeline": [
+        {
+          "t": 48,
+          "text": "Mira opens from the crane"
+        },
+        {
+          "t": 54,
+          "text": "Second retaker is picked"
+        },
+        {
+          "t": 61,
+          "text": "Last retaker defuses under smoke"
+        }
+      ],
+      "es": {
+        "arena": "Muelles Neón",
+        "weapon": "Rifle de precisión",
+        "brief": "Post-plant largo. Mira tiene rifle de precisión y tres retakers en los muelles.",
+        "reveal": "Mira baja a dos retakers y el último desactiva.",
+        "timeline": [
+          {
+            "t": 48,
+            "text": "Mira abre desde la grúa"
+          },
+          {
+            "t": 54,
+            "text": "El segundo retaker es eliminado"
+          },
+          {
+            "t": 61,
+            "text": "El último retaker desactiva bajo humo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-23",
+      "arena": "Glass Ridge",
+      "side": "defense",
+      "clutcher": "Oren",
+      "team": "Placeholder Team A",
+      "enemiesAlive": 3,
+      "secondsIntoRound": 31,
+      "spikePlanted": false,
+      "weapon": "SMG",
+      "health": 70,
+      "answer": "win",
+      "brief": "Close hold. Oren is hurt but has an SMG and three attackers entering the ridge.",
+      "reveal": "Oren wins three close duels and holds the ridge.",
+      "timeline": [
+        {
+          "t": 31,
+          "text": "Oren sprays the first attacker"
+        },
+        {
+          "t": 35,
+          "text": "Second attacker is caught in the doorway"
+        },
+        {
+          "t": 39,
+          "text": "Last attacker falls to the reload punish"
+        }
+      ],
+      "es": {
+        "arena": "Cresta de Vidrio",
+        "weapon": "Subfusil",
+        "brief": "Hold corto. Oren está herido pero tiene subfusil y tres atacantes entrando a la cresta.",
+        "reveal": "Oren gana tres duelos cortos y mantiene la cresta.",
+        "timeline": [
+          {
+            "t": 31,
+            "text": "Oren hace spray al primer atacante"
+          },
+          {
+            "t": 35,
+            "text": "El segundo atacante es cazado en la puerta"
+          },
+          {
+            "t": 39,
+            "text": "El último atacante cae al castigo de recarga"
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeholder-24",
+      "arena": "Iron Hollow",
+      "side": "attack",
+      "clutcher": "Tess",
+      "team": "Placeholder Team B",
+      "enemiesAlive": 2,
+      "secondsIntoRound": 72,
+      "spikePlanted": true,
+      "weapon": "Sidearm only",
+      "health": 100,
+      "answer": "none",
+      "brief": "After the plant, Tess is left with a sidearm against two full-buy retakers.",
+      "reveal": "Tess never wins a duel and the spike is defused.",
+      "timeline": [
+        {
+          "t": 72,
+          "text": "Tess tries to hold a close angle"
+        },
+        {
+          "t": 76,
+          "text": "Both retakers swing together"
+        },
+        {
+          "t": 78,
+          "text": "Tess is eliminated, spike defused"
+        }
+      ],
+      "es": {
+        "arena": "Hondonada de Hierro",
+        "weapon": "Solo pistola",
+        "brief": "Tras plantar, Tess queda con pistola contra dos retakers con compra completa.",
+        "reveal": "Tess no gana ningún duelo y el spike es desactivado.",
+        "timeline": [
+          {
+            "t": 72,
+            "text": "Tess intenta cubrir un ángulo corto"
+          },
+          {
+            "t": 76,
+            "text": "Ambos retakers asoman juntos"
+          },
+          {
+            "t": 78,
+            "text": "Tess es eliminada; spike desactivado"
+          }
+        ]
+      }
     }
   ]
 }

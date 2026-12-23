@@ -26,6 +26,35 @@ import { ROOT, validateDoc } from '../lib/scenarios.js';
 const KILL_TYPES = new Set(['player-killed-player', 'player-selfkilled-player', 'player-teamkilled-player']);
 const cap = (s) => (s ? String(s).charAt(0).toUpperCase() + String(s).slice(1) : 'Unknown');
 
+function prettyWinType(winType, lang = 'en') {
+  const en = {
+    bombExploded: 'spike detonated',
+    bombDefused: 'defused',
+    opponentEliminated: 'elimination',
+    elimination: 'elimination',
+    timeExpired: 'time expired',
+  };
+  const es = {
+    bombExploded: 'spike detonado',
+    bombDefused: 'desactivado',
+    opponentEliminated: 'eliminación',
+    elimination: 'eliminación',
+    timeExpired: 'tiempo agotado',
+  };
+  const map = lang === 'es' ? es : en;
+  return map[winType] || winType;
+}
+
+function spanishEvent(text, name) {
+  if (text === 'Round won') return 'Ronda ganada';
+  if (text === name + ' is eliminated') return name + ' es eliminado';
+  const kill = text.match(new RegExp('^' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' eliminates (.+)$'));
+  if (kill) return name + ' elimina a ' + kill[1];
+  const left = text.match(/ is left alone against (\d+)$/);
+  if (left) return name + ' queda solo contra ' + left[1];
+  return text;
+}
+
 /** Stream envelopes (one JSON object per line) out of a .jsonl.zst or plain .jsonl file. */
 export async function* readEnvelopes(file) {
   let input = fs.createReadStream(file);
@@ -128,17 +157,26 @@ export async function extractClutches(envelopes, { team = '', seriesId = '' } = 
           const name = game.playerName[c.playerId] || 'Clutcher';
           const answer = c.teamId === winner ? 'win' : (c.killsAfter > 0 ? 'kills' : 'none');
           const reveal = answer === 'win'
-            ? name + ' wins the 1v' + c.enemies + (winType ? ' (' + winType + ')' : '') + '.'
+            ? name + ' wins the 1v' + c.enemies + (winType ? ' (' + prettyWinType(winType) + ')' : '') + '.'
             : answer === 'kills'
               ? name + ' takes ' + c.killsAfter + ' down but the round is lost.'
               : name + ' loses the 1v' + c.enemies + ' without a kill.';
+          const revealEs = answer === 'win'
+            ? name + ' gana el 1v' + c.enemies + (winType ? ' (' + prettyWinType(winType, 'es') + ')' : '') + '.'
+            : answer === 'kills'
+              ? name + ' elimina a ' + c.killsAfter + ' pero pierde la ronda.'
+              : name + ' pierde el 1v' + c.enemies + ' sin baja.';
           const timeline = c.timeline.length ? c.timeline.slice() : [{ t: c.t, text: name + ' is left alone against ' + c.enemies }];
           if (answer === 'win' && !timeline.some((x) => /wins/.test(x.text))) timeline.push({ t: timeline[timeline.length - 1].t + 1, text: 'Round won' });
+          const timelineEs = timeline.map((e) => ({ t: e.t, text: spanishEvent(e.text, name) }));
+          const brief = name + ' is alone in a 1v' + c.enemies + (c.planted ? ' with the spike planted.' : '.');
+          const briefEs = name + ' está solo en un 1v' + c.enemies + (c.planted ? ' con el spike plantado.' : '.');
           const scenario = {
             id: 'grid-' + (seriesId || 'x') + '-' + game.id.slice(0, 8) + '-r' + game.roundNo + '-p' + c.playerId,
             arena: cap(game.map), side: c.side === 'attacker' ? 'attack' : 'defense',
             clutcher: name, team: tname, enemiesAlive: c.enemies, secondsIntoRound: Math.min(299, c.t),
-            spikePlanted: c.planted, answer, reveal, timeline,
+            spikePlanted: c.planted, answer, brief, reveal, timeline,
+            es: { arena: cap(game.map), brief: briefEs, reveal: revealEs, timeline: timelineEs },
           };
           found.push({ gameId: game.id, scenario });
         }
